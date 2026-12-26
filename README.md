@@ -20,3 +20,7 @@ Notes I keep while learning design alongside code. Mostly for myself, so they ar
 - [ ] Notes on dark mode palettes
 # design-notes
 Notes from learning design basics: color, type, layout.
+
+## 2026-12-26
+- 整理了一版配色记录：先定中性色，再加一个强调色，页面一下子清爽很多。
+- 留意字号层级，别一页里出现太多档。
